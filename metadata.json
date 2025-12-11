@@ -1,0 +1,5 @@
+{
+  "name": "Gyan Ganga Vidhya Mandir Fee System",
+  "description": "A comprehensive student fee management system developed by Aapbiti News by SRM. Features include Admin controls for class promotion and fee structure, Accountant panels for fee collection and back-balance management, and student history tracking.",
+  "requestFramePermissions": []
+}
